@@ -17,7 +17,7 @@ export default {
     commonjs(),
     typescript(),
     postcss({
-      modules: true,
+      modules: false,
       extract: true,
     }),
     terser(),

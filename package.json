@@ -1,6 +1,6 @@
 {
   "name": "scroll-lock-react",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A React component to lock scrolling on the webpage.",
   "main": "dist/bundle.js",
   "module": "dist/bundle.js",
